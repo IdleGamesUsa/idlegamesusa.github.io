@@ -36,10 +36,10 @@ window.LEAGUE = {
 
   teams: [
     { name: "Mike",    teamName: "Team Mike",    color: "#e52521", emoji: "🔴" },
-    { name: "Jenna",   teamName: "Team Jenna",   color: "#f06292", emoji: "🌸" },
-    { name: "Bri",     teamName: "Team Bri",     color: "#1e88e5", emoji: "🔵" },
-    { name: "Kayden",  teamName: "Team Kayden",  color: "#43a047", emoji: "🟢" },
-    { name: "Johnnie", teamName: "Team Johnnie", color: "#fb8c00", emoji: "🟠" }
+    { name: "Jenna",   teamName: "Team Jenna",   color: "#8e24aa", emoji: "🟣" },
+    { name: "Bri",     teamName: "Team Bri",     color: "#ec407a", emoji: "🩷" },
+    { name: "Kayden",  teamName: "Team Kayden",  color: "#1e88e5", emoji: "🔵" },
+    { name: "Johnnie", teamName: "Team Johnnie", color: "#212121", emoji: "⚫" }
   ],
 
   // Schedule from Research Bot's 16-week league plan. Each week runs Monday to Sunday.
