@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Schedule · Dolan MK Season 1</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8F%81%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="checkered" aria-hidden="true"></div>
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="flag" aria-hidden="true">🏁</span><span>Dolan MK <span class="accent">Season 1</span></span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Standings</a>
+        <a href="teams.html">Teams</a>
+        <a href="schedule.html" aria-current="page">Schedule</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-banner">
+      <img src="images/hero-mario-kart-world.jpg" srcset="images/hero-mario-kart-world-800.jpg 800w, images/hero-mario-kart-world.jpg 1600w" sizes="(max-width: 1100px) 100vw, 1100px" alt="Mario Kart World racers on the track">
+      <div class="label"><h1>Schedule</h1><p>16 weeks · each week runs Monday to Sunday · play the races any time that week.</p></div>
+    </div>
+
+    <div class="card filters">
+      <label>Team
+        <select id="filter-team"></select>
+      </label>
+      <label>Week
+        <select id="filter-week"></select>
+      </label>
+      <span class="count" id="filter-count"></span>
+    </div>
+    <div id="schedule-list"></div>
+    <p class="note" id="data-problems" hidden></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="checkered" aria-hidden="true"></div>
+    <p>🏁 <span data-title>Dolan MK Season 1</span> · Family Mario Kart league · 16 weeks, Monday to Sunday</p>
+    <p>Mario Kart and all track images © Nintendo. Unofficial family fan site.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Standings · Dolan MK Season 1</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8F%81%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="checkered" aria-hidden="true"></div>
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="flag" aria-hidden="true">🏁</span><span>Dolan MK <span class="accent">Season 1</span></span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Standings</a>
+        <a href="teams.html">Teams</a>
+        <a href="schedule.html">Schedule</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-bg" src="images/hero-mario-kart-world.jpg" srcset="images/hero-mario-kart-world-800.jpg 800w, images/hero-mario-kart-world.jpg 1600w" sizes="(max-width: 1100px) 100vw, 1100px" alt="Mario Kart World racers racing together">
+      <div class="hero-text">
+        <span class="eyebrow">Family Mario Kart World League</span>
+        <h1 data-title>Dolan MK Season 1</h1>
+        <p>Mike · Jenna · Bri · Kayden · Johnnie</p>
+      </div>
+    </section>
+
+    <div class="stats-strip">
+      <div class="card stat"><div class="v" id="stat-teams">5</div><div class="l">Teams</div></div>
+      <div class="card stat"><div class="v" id="stat-weeks">16</div><div class="l">Weeks</div></div>
+      <div class="card stat"><div class="v" id="stat-races">90</div><div class="l">Races</div></div>
+      <div class="card stat"><div class="v" id="stat-played">0 / 90</div><div class="l">Races played</div></div>
+    </div>
+
+    <h2 class="section-title" style="margin-top:0">🏆 Standings</h2>
+    <div class="card table-wrap">
+      <table class="standings">
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col" class="team-col">Team</th>
+            <th scope="col"><span class="h-full">Played</span><span class="h-short">P</span></th>
+            <th scope="col"><span class="h-full">Wins</span><span class="h-short">W</span></th>
+            <th scope="col"><span class="h-full">Losses</span><span class="h-short">L</span></th>
+            <th scope="col"><span class="h-full">Win %</span><span class="h-short">%</span></th>
+            <th scope="col"><span class="h-full">Points</span><span class="h-short">Pts</span></th>
+          </tr>
+        </thead>
+        <tbody id="standings-body"></tbody>
+      </table>
+    </div>
+    <p class="note" id="points-note"></p>
+    <p class="note" id="data-problems" hidden></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="checkered" aria-hidden="true"></div>
+    <p>🏁 <span data-title>Dolan MK Season 1</span> · Family Mario Kart league · 16 weeks, Monday to Sunday</p>
+    <p>Mario Kart and all track images © Nintendo. Unofficial family fan site.</p>
+  </footer>
+</body>
+</html>
